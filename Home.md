@@ -2,10 +2,10 @@ Welcome to the raylib_misc wiki, a place where you can learn all about what this
 
 # Wiki Map
 
-* About
-  * Project Goals
-  * Examples
-  * Tooling
+* [About](https://github.com/RealDoigt/raylib_misc/wiki/About)
+  * [Project Goals](https://github.com/RealDoigt/raylib_misc/wiki/About#project-goals)
+  * [Examples](https://github.com/RealDoigt/raylib_misc/wiki/About#examples)
+  * [Tooling](https://github.com/RealDoigt/raylib_misc/wiki/About#tooling)
 * Installation
 * raylib_misc Library Structure
   * Color Module
