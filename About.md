@@ -1,4 +1,4 @@
-(français)[https://github.com/RealDoigt/raylib_misc/wiki/About-(fr.ca)]
+[français](https://github.com/RealDoigt/raylib_misc/wiki/About-(fr.ca))
 # About
 raylib_misc is an object oriented wrapper, abstraction layer and miscellaneous utility library which can be mostly used as a replacement to directly using raylib-d. You still need raylib-d, because raylib_misc uses it internally, but you don't usually have to use it most of the time.
 
