@@ -47,7 +47,7 @@ The description of this method assumes the reader has sufficient technical knowl
 Note: raylib_misc has never been tested on Windows and it is not a supported platform. Please consider switching to Linux or using a Linux VM if you want official support.
 
 ### Using the Linux methods above
-Some adapting will be required, but it should be possible to use the methods above if you have WSL installed on your system or some other unix emulator like Cygwin and MSYS2
+Some adapting will be required, but it should be possible to use the methods above if you have WSL installed on your system or some other unix emulator like Cygwin and MSYS2.
 
 ### The native approach
 1. Install raylib-d using the official [raylib-d installation guide](https://github.com/schveiguy/raylib-d#installation).
