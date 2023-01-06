@@ -6,7 +6,7 @@ Welcome to the raylib_misc wiki, a place where you can learn all about what this
   * [Project Goals](https://github.com/RealDoigt/raylib_misc/wiki/About#project-goals)
   * [Examples](https://github.com/RealDoigt/raylib_misc/wiki/About#examples)
   * [Tooling](https://github.com/RealDoigt/raylib_misc/wiki/About#tooling)
-* Installation
+* [Installation](https://github.com/RealDoigt/raylib_misc/wiki/Installation)
 * raylib_misc Library Structure
   * Color Module
     * Web Colors
