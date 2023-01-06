@@ -4,7 +4,7 @@ Setting up a raylib_misc project is not hard, but there are multiple ways to go 
 
 ## On Linux
 ### Using REDSE
-The [raylib-d Setup Environnment Script](https://github.com/RealDoigt/raylib-d-setup-environment-script/blob/main/redse.sh) is the current installer for raylib_misc. As you'll see, it has its limitations unfortunately.
+The [raylib-d Setup Environment Script](https://github.com/RealDoigt/raylib-d-setup-environment-script/blob/main/redse.sh) is the current installer for raylib_misc. As you'll see, it has its limitations unfortunately.
 
 1. The first things you want to do is make a folder for your project and download the installation script there. 
 2. Edit [line 83](https://github.com/RealDoigt/raylib-d-setup-environment-script/blob/3887acf980983332721367c7e8310eb96185ece3/redse.sh#L83) of the script from `dub add raylib-d` to `dub add raylib-d@4.0.0`
