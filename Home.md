@@ -8,10 +8,10 @@ Welcome to the raylib_misc wiki, a place where you can learn all about what this
   * [Tooling](https://github.com/RealDoigt/raylib_misc/wiki/About#tooling)
 * [Installation](https://github.com/RealDoigt/raylib_misc/wiki/Installation)
 * raylib_misc Library Structure
-  * Color Module
-    * Web Colors
-    * X11 Colors
-    * Translucent Colors
+  * [Color Module](https://github.com/RealDoigt/raylib_misc/wiki/Color-Module)
+    * [Web Colors](https://github.com/RealDoigt/raylib_misc/wiki/Color-Module#web-colors)
+    * [X11 Colors](https://github.com/RealDoigt/raylib_misc/wiki/Color-Module#x11-colors)
+    * [Translucent Colors](https://github.com/RealDoigt/raylib_misc/wiki/Color-Module#translucent-colors)
   * Image Module
     * Image Class
     * Clickable Image Class
