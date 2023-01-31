@@ -41,4 +41,4 @@ Some adapting will be required, but it should be possible to use the methods abo
 ## On other systems
 Note: raylib_misc has never been tested on other operating systems. Linux is the only officially supported platform. Please consider switching to Linux or using a Linux VM if you want official support.
 
-With some adapting, most other systems which can run bash scripts should be able to use the first two Linux methods described here. In REDSE, you'll need to modify the lines 65 and 69 to 71. In RMPI, the lines to modify are 54 and 58 to 64. If you adapt RMPI to your system, please consider making a pull request on its repository.
+With some adapting, most other systems which can run bash scripts should be able to use the first two Linux methods described here. In RMPI, the lines to modify are 54 and 58 to 64. If you adapt RMPI to your system, please consider making a pull request on its repository.
