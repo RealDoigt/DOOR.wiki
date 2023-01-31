@@ -3,23 +3,8 @@
 Setting up a raylib_misc project is not hard, but there are multiple ways to go about it.
 
 ## On Linux
-### Using REDSE
-The [raylib-d Setup Environment Script](https://github.com/RealDoigt/raylib-d-setup-environment-script/blob/main/redse.sh) is the current installer for raylib_misc. As you'll see, it has its limitations unfortunately.
-
-1. The first things you want to do is make a folder for your project and download the installation script there. 
-2. Edit [line 83](https://github.com/RealDoigt/raylib-d-setup-environment-script/blob/3887acf980983332721367c7e8310eb96185ece3/redse.sh#L83) of the script from `dub add raylib-d` to `dub add raylib-d@4.0.0`
-3. Run the script and select the 'y' option when prompted with "Use Doigt's raylib_misc utilities?".
-4. [Download](https://github.com/RealDoigt/raylib_misc/archive/refs/heads/main.zip) the raylib_misc source code from github. Put the lib folder from the zip inside the source folder of your project (and rename it to raylib_misc).
-5. You're done!
-
-The script doesn't configure your .gitignore for you unfortunately, so as an optional step, you should create a .gitignore file at the root of your project with the following contents:
-```.gitignore
-source/raylib_misc/*
-< your project's name >
-.dub
-``` 
 ### Using RMPI
-The raylib_misc Project Installer (RMPI) is going to be the new official installer for raylib_misc. However it is untested and the current structure of project is not quite ready for this new installation script. It should replace REDSE sooner or later.
+The raylib_misc Project Installer (RMPI) is going to be the official installer for raylib_misc. However it is untested and the current structure of project is not quite ready for this new installation script. It should replace REDSE sooner or later.
 
 1. The first things you want to do is make a folder for your project, then [download](https://github.com/RealDoigt/RMPI/archive/refs/heads/main.zip) and unzip the installation script there.
     * If you want to install the updater, you'll have to manually fetch it from [Alien-Hack](https://github.com/RealDoigt/Alien-Hack-D/blob/pr%C3%A9paration-pour-dub/data/update_rm.sh)'s "preparation for dub" branch for now.
