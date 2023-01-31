@@ -3,22 +3,8 @@
 Installer un projet raylib_misc n'est pas difficile, mais il existe plusieurs moyens de le faire.
 
 ## Sur Linux
-### Avec REDSE
-[REDSE](https://github.com/RealDoigt/raylib-d-setup-environment-script/blob/main/redse.sh) est l'installateur actuel de raylib_misc. Malheureusement, il est vieux et limité comme on va le voir très bientôt.
-
-1. La première chose qu'il faut faire est de créer un dossier pour le projet et y mettre le script d'installation. 
-2. Changer la [ligne 83](https://github.com/RealDoigt/raylib-d-setup-environment-script/blob/3887acf980983332721367c7e8310eb96185ece3/redse.sh#L83) de `dub add raylib-d` pour `dub add raylib-d@4.0.0`
-3. Exécuter le script et selectionner l'option « y » quand la question "Use Doigt's raylib_misc utilities?" apparait.
-4. [Télécharger](https://github.com/RealDoigt/raylib_misc/archive/refs/heads/main.zip) le code source de raylib_misc depuis Github. Il faudra mettre le fichier « lib » de l'archive zip dans le dossier source (et le renommer « raylib_misc »).
-
-Malheureusement, le script ne configure pas le fichier .gitignore, donc il faut créer un fichier .gitignore à la racine du project avec le contenu suivant:
-```.gitignore
-source/raylib_misc/*
-« nom du projet »
-.dub
-``` 
 ### Avec RMPI
-RMPI est le nouveau script d'installation de raylib_misc. Il est beaucoup mieux que l'ancient, cependant il n'a pas été testé et la structure actuelle du projet n'est pas encore prête. Malgré tout, RMPI remplacera REDSE bientôt.
+RMPI est le script d'installation de raylib_misc.
 
 1. La première chose qu'il faut faire est de créer un dossier pour le projet. Ensuite il faut [télécharger](https://github.com/RealDoigt/RMPI/archive/refs/heads/main.zip) le script d'installation et l'y extraire.
     * S'il est nécessaire d'avoir le script de mise à jour, il faut aller le chercher directement sur le projet de [Alien-Hack](https://github.com/RealDoigt/Alien-Hack-D/blob/pr%C3%A9paration-pour-dub/data/update_rm.sh) pour l'instant.
