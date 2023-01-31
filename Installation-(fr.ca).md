@@ -7,7 +7,6 @@ Installer un projet raylib_misc n'est pas difficile, mais il existe plusieurs mo
 RMPI est le script d'installation de raylib_misc.
 
 1. La première chose qu'il faut faire est de créer un dossier pour le projet. Ensuite il faut [télécharger](https://github.com/RealDoigt/RMPI/archive/refs/heads/main.zip) le script d'installation et l'y extraire.
-    * S'il est nécessaire d'avoir le script de mise à jour, il faut aller le chercher directement sur le projet de [Alien-Hack](https://github.com/RealDoigt/Alien-Hack-D/blob/pr%C3%A9paration-pour-dub/data/update_rm.sh) pour l'instant.
     * Pour que le script fonctionne correctement, il faut que tous les fichiers du zip soient au niveau de la racine du projet et non dans leur propre dossier.
 2. Exécuter le script.
 
