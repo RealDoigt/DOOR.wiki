@@ -4,7 +4,7 @@ Setting up a raylib_misc project is not hard, but there are multiple ways to go 
 
 ## On Linux
 ### Using RMPI
-The raylib_misc Project Installer (RMPI) is going to be the official installer for raylib_misc. However it is untested and the current structure of project is not quite ready for this new installation script. It should replace REDSE sooner or later.
+The raylib_misc Project Installer (RMPI) is the official installer for raylib_misc.
 
 1. The first things you want to do is make a folder for your project, then [download](https://github.com/RealDoigt/RMPI/archive/refs/heads/main.zip) and unzip the installation script there.
     * If you want to install the updater, you'll have to manually fetch it from [Alien-Hack](https://github.com/RealDoigt/Alien-Hack-D/blob/pr%C3%A9paration-pour-dub/data/update_rm.sh)'s "preparation for dub" branch for now.
