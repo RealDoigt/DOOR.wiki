@@ -35,3 +35,4 @@ Welcome to the raylib_misc wiki, a place where you can learn all about what this
     * Audio Class
     * Wave Class
   * Core Module (WIP)
+  * UI Module (WIP)
