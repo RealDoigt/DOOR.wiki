@@ -8,7 +8,7 @@ The goal of the project is to make development for games using raylib a bit easi
 In the long term future, raylib_misc will be using draylib as a backend instead of raylib-d and this may come with some modules disappearing or fundamentally changing when it happens.
 
 ## Examples
-There aren't many examples of real use of raylib_misc at the moment save for [Alien-Hack](https://github.com/RealDoigt/Alien-Hack-D), which is a work in progress game for the Steam Deck.
+There aren't many examples of real use of raylib_misc at the moment save for [Alien-Hack](https://github.com/RealDoigt/Alien-Hack-D), which is a work in progress game for Linux.
 
 ## Tooling
 There are some useful shell scripts that have come out for making the installation and update of raylib_misc a comfortable experience:
