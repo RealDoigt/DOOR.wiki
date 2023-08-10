@@ -16,7 +16,7 @@ Welcome to the raylib_misc wiki, a place where you can learn all about what this
     * Image Class
     * Clickable Image Class
     * Clickable Image with Delegates
-    * Texture Class
+    * [Texture Class](https://github.com/RealDoigt/raylib_misc/wiki/Image-Module#Texture-Class)
   * Shape Module
     * Shape Class
     * Shape Factory
