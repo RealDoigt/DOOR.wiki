@@ -52,9 +52,12 @@ The update method comes in two flavours:
 `void update(Img image)` and `void update(Img image, Rectangle rectangle)`
 The former changes the image of the texture on the GPU. The latter also does that in addition to confining the new image data to the dimensions of the rectangle. Do note that the using an image smaller than the rectangle will yield potentially undesirable effects.
 
+The following examples start with this image:
+![image](https://github.com/RealDoigt/raylib_misc/assets/57451013/be484117-e959-4cfe-8c13-9285b62c15ce)
+
+
 Take for example this image that we want to update the original texture with:
 ![image](https://github.com/RealDoigt/raylib_misc/assets/57451013/3d1a7f10-4c45-42d1-926e-17f06ec483c3)
-
 
 Now using a smaller rectangle this is what we get: 
 ![image](https://github.com/RealDoigt/raylib_misc/assets/57451013/fc62c3d6-d68c-425d-9e8b-b6509db61bfa)
