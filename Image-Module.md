@@ -7,7 +7,7 @@ As with all other modules, you can access the color module with a simple `import
 All of these modules translate and extend raylib images into an object oriented paradigm. Each module contains a single class which itself has multiple methods.
 ## Image
 ## Clickable Image
-## Clickable IMage with Delegate
+## Clickable Image with Delegate
 ## Texture
 The Texture module contains a class called Tx2d. The name was chosen to prevent conflicts with raylib's Texture type. Textures are usually faster than images because they are stored and drawn by the GPU rather than the CPU. When you initialize a Tx2d, the class will essentially send all the image data to the GPU.
 
