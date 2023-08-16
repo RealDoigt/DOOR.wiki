@@ -68,5 +68,27 @@ Playing with the rectangle's settings should yield various results. The original
 
 This method only has one variant: `void generateMipmaps()`.
 
-This method generates GPU mipmaps of the texture. It's helpful for reducing aliasing (grainy, overly sharp visual artificats) when the texture is viewed from a rendered from a large distance.
+This method generates mipmaps of the texture on the GPU. It's helpful for reducing aliasing (grainy, overly sharp visual artificats) when the texture is viewed from a rendered from a large distance.
 
+#### setFilter
+
+`void setFilter(int filter)`
+
+This method apply a filter on the texture.
+
+The `filter` parameter can take in any of these values from the `TextureFilter` enum from the `raylib` module:
+
+```d
+// Texture parameters: filter mode
+// NOTE 1: Filtering considers mipmaps if available in the texture
+// NOTE 2: Filter is accordingly set for minification and magnification
+enum TextureFilter
+{
+    TEXTURE_FILTER_POINT = 0, // No filter, just pixel aproximation
+    TEXTURE_FILTER_BILINEAR = 1, // Linear filtering
+    TEXTURE_FILTER_TRILINEAR = 2, // Trilinear filtering (linear with mipmaps)
+    TEXTURE_FILTER_ANISOTROPIC_4X = 3, // Anisotropic filtering 4x
+    TEXTURE_FILTER_ANISOTROPIC_8X = 4, // Anisotropic filtering 8x
+    TEXTURE_FILTER_ANISOTROPIC_16X = 5 // Anisotropic filtering 16x
+}
+```
