@@ -92,3 +92,21 @@ enum TextureFilter
     TEXTURE_FILTER_ANISOTROPIC_16X = 5 // Anisotropic filtering 16x
 }
 ```
+#### setWrap
+
+`void SetWrap(int wrap)`
+
+This method sets the texture wrapping mode. This is controls how the GPU wraps the texture around a model.
+
+The `wrap` parameter can take in one of the following values values from the `TextureWrap` enum from the `raylib` module:
+
+```d
+// Texture parameters: wrap mode
+enum TextureWrap
+{
+    TEXTURE_WRAP_REPEAT = 0, // Repeats texture in tiled mode
+    TEXTURE_WRAP_CLAMP = 1, // Clamps texture to edge pixel in tiled mode
+    TEXTURE_WRAP_MIRROR_REPEAT = 2, // Mirrors and repeats the texture in tiled mode
+    TEXTURE_WRAP_MIRROR_CLAMP = 3 // Mirrors and clamps to border the texture in tiled mode
+}
+```
