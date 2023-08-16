@@ -63,3 +63,10 @@ Now using a smaller rectangle this is what we get:
 ![image](https://github.com/RealDoigt/raylib_misc/assets/57451013/fc62c3d6-d68c-425d-9e8b-b6509db61bfa)
 
 Playing with the rectangle's settings should yield various results. The original raylib documentation on this feature is not very explicit as to the purpose of updating with a rectangle, so it is recommended that one be careful and test often when using that variant.
+
+### generateMipmaps
+
+This method only has one variant: `void generateMipmaps()`.
+
+This method generates GPU mipmaps of the texture. It's helpful for reducing aliasing (grainy, overly sharp visual artificats) when the texture is viewed from a rendered from a large distance.
+
