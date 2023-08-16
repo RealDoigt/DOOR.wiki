@@ -64,7 +64,7 @@ Now using a smaller rectangle this is what we get:
 
 Playing with the rectangle's settings should yield various results. The original raylib documentation on this feature is not very explicit as to the purpose of updating with a rectangle, so it is recommended that one be careful and test often when using that variant.
 
-### generateMipmaps
+#### generateMipmaps
 
 This method only has one variant: `void generateMipmaps()`.
 
