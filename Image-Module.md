@@ -110,3 +110,56 @@ enum TextureWrap
     TEXTURE_WRAP_MIRROR_CLAMP = 3 // Mirrors and clamps to border the texture in tiled mode
 }
 ```
+
+#### draw
+
+There are are 8 variants of `draw` as well as 4 explicit methods prefixed with "draw":
+
+Variants:
+
+`void draw(int x, int y, Color tint = white)`
+`void draw(Vector2 position, Color tint = white)`
+`void draw(int x, int y, float rotation, float scale, Color tint = white)`
+`void draw(Vector2 position, float rotation, float scale, Color tint = white)`
+`void draw(Rectangle source, int x, int y, Color tint = white)`
+`void draw(Rectangle source, Vector2 position, Color tint = white)`
+`void draw(Vector2 tiling, Vector2 offset, Rectangle quad, Color tint = white)`
+`void draw(Rectangle source, Rectangle dest, Vector2 origin, float rotation, Color tint = white)`
+
+Prefixed with "draw":
+
+`void drawTiled(Rectangle source, Rectangle dest, Vector2 origin, float rotation, float scale, Color tint = white)`
+`void drawNPatch(NPatchInfo nPatchInfo, Rectangle dest, Vector2 origin, float rotation, Color tint = white)`
+`void drawPolygon(Vector2 center, Vector2[] points, Vector2[] texcoords, Color tint = white)
+
+These are wrappers for various `DrawTexture*` functions in raylib.
+
+You get various degrees over how the texture is drawn based on which method you use.
+
+Here's an example of how to use the simplest `draw` method:
+
+```d
+import raylib_misc;
+import raylib;
+
+void main()
+{
+    InitWindow(640, 480, "A raylib game");
+    SetTargetFPS(60);
+    
+    auto myTexture = new Tx2d("/path/to/image.png");        
+
+    while (!WindowShouldClose)
+    {
+        BeginDrawing;
+        scope (exit) EndDrawing;
+
+        green.ClearBackground;
+        myTexture.draw(0, 0);
+    }
+}
+```
+
+The result will be the loaded texture being drawn at the top left of the window:
+![Green 640x480 window with 128x128 raylib logo drawn on the top-left](https://github.com/RealDoigt/raylib_misc/assets/16501024/1d1d55d3-8e9c-4cac-a254-b846060eb68d)
+
