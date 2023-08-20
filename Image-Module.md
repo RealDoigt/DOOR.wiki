@@ -117,20 +117,20 @@ There are are 8 variants of `draw` as well as 4 explicit methods prefixed with "
 
 Variants:
 
-`void draw(int x, int y, Color tint = white)`
-`void draw(Vector2 position, Color tint = white)`
-`void draw(int x, int y, float rotation, float scale, Color tint = white)`
-`void draw(Vector2 position, float rotation, float scale, Color tint = white)`
-`void draw(Rectangle source, int x, int y, Color tint = white)`
-`void draw(Rectangle source, Vector2 position, Color tint = white)`
-`void draw(Vector2 tiling, Vector2 offset, Rectangle quad, Color tint = white)`
-`void draw(Rectangle source, Rectangle dest, Vector2 origin, float rotation, Color tint = white)`
+- `void draw(int x, int y, Color tint = white)`
+- `void draw(Vector2 position, Color tint = white)`
+- `void draw(int x, int y, float rotation, float scale, Color tint = white)`
+- `void draw(Vector2 position, float rotation, float scale, Color tint = white)`
+- `void draw(Rectangle source, int x, int y, Color tint = white)`
+- `void draw(Rectangle source, Vector2 position, Color tint = white)`
+- `void draw(Vector2 tiling, Vector2 offset, Rectangle quad, Color tint = white)`
+- `void draw(Rectangle source, Rectangle dest, Vector2 origin, float rotation, Color tint = white)`
 
 Prefixed with "draw":
 
-`void drawTiled(Rectangle source, Rectangle dest, Vector2 origin, float rotation, float scale, Color tint = white)`
-`void drawNPatch(NPatchInfo nPatchInfo, Rectangle dest, Vector2 origin, float rotation, Color tint = white)`
-`void drawPolygon(Vector2 center, Vector2[] points, Vector2[] texcoords, Color tint = white)
+- `void drawTiled(Rectangle source, Rectangle dest, Vector2 origin, float rotation, float scale, Color tint = white)`
+- `void drawNPatch(NPatchInfo nPatchInfo, Rectangle dest, Vector2 origin, float rotation, Color tint = white)`
+- `void drawPolygon(Vector2 center, Vector2[] points, Vector2[] texcoords, Color tint = white)`
 
 These are wrappers for various `DrawTexture*` functions in raylib.
 
