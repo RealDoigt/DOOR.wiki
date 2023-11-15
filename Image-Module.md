@@ -1,5 +1,5 @@
 # Image Module
-As with all other modules, you can access the color module with a simple `import raylib_misc;`, but if you only want the image module, it's `import raylib_misc.images;`. The Image Module is comprised of 4 sub-modules:
+As with all other modules, you can access the image module with a simple `import raylib_misc;`, but if you only want the image module, it's `import raylib_misc.images;`. The Image Module is comprised of 4 sub-modules:
 * Image (`raylib_misc.images.image`)
 * Clickable Image (`raylib_misc.images.clickable`)
 * Clickable Image with Delegate (`raylib_misc.images.clickable_delegate`)
