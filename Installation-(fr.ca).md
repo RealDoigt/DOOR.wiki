@@ -1,4 +1,4 @@
-[français](https://github.com/RealDoigt/raylib_misc/wiki/Installation-(fr.ca))
+[english](https://github.com/RealDoigt/raylib_misc/wiki/Installation)
 # Installation
 Installer un projet raylib_misc n'est pas difficile, mais il existe plusieurs moyens de le faire.
 
