@@ -2,21 +2,21 @@ Welcome to the DOOR wiki, a place where you can learn all about what this librar
 
 # Wiki Map
 
-* [About](https://github.com/RealDoigt/raylib_misc/wiki/About)
-  * [Project Goals](https://github.com/RealDoigt/raylib_misc/wiki/About#project-goals)
-  * [Examples](https://github.com/RealDoigt/raylib_misc/wiki/About#examples)
-  * [Tooling](https://github.com/RealDoigt/raylib_misc/wiki/About#tooling)
-* [Installation](https://github.com/RealDoigt/raylib_misc/wiki/Installation)
+* [About](https://github.com/RealDoigt/DOOR/wiki/About)
+  * [Project Goals](https://github.com/RealDoigt/DOOR/wiki/About#project-goals)
+  * [Examples](https://github.com/RealDoigt/DOOR/wiki/About#examples)
+  * [Tooling](https://github.com/RealDoigt/DOOR/wiki/About#tooling)
+* [Installation](https://github.com/RealDoigt/DOOR/wiki/Installation)
 * raylib_misc Library Structure
-  * [Color Module](https://github.com/RealDoigt/raylib_misc/wiki/Color-Module)
-    * [Web Colors](https://github.com/RealDoigt/raylib_misc/wiki/Color-Module#web-colors)
-    * [X11 Colors](https://github.com/RealDoigt/raylib_misc/wiki/Color-Module#x11-colors)
-    * [Translucent Colors](https://github.com/RealDoigt/raylib_misc/wiki/Color-Module#translucent-colors)
+  * [Color Module](https://github.com/RealDoigt/DOOR/wiki/Color-Module)
+    * [Web Colors](https://github.com/RealDoigt/DOOR/wiki/Color-Module#web-colors)
+    * [X11 Colors](https://github.com/RealDoigt/DOOR/wiki/Color-Module#x11-colors)
+    * [Translucent Colors](https://github.com/RealDoigt/DOOR/wiki/Color-Module#translucent-colors)
   * Image Module
     * Image Class
     * Clickable Image Class
     * Clickable Image with Delegates
-    * [Texture Class](https://github.com/RealDoigt/raylib_misc/wiki/Image-Module#Texture-Class)
+    * [Texture Class](https://github.com/RealDoigt/DOOR/wiki/Image-Module#Texture-Class)
   * Shape Module
     * Shape Class
     * Shape Factory
@@ -27,7 +27,7 @@ Welcome to the DOOR wiki, a place where you can learn all about what this librar
     * Text Class
     * Custom Text Class
     * Clickable Text Class (WIP)
-  * Audio Module (WIP)
+  * Audio Module
     * Device Class
     * IAudio Interface
     * Music Class
@@ -35,4 +35,5 @@ Welcome to the DOOR wiki, a place where you can learn all about what this librar
     * Audio Class
     * Wave Class
   * Core Module (WIP)
+    * Window Class
   * UI Module (WIP)
