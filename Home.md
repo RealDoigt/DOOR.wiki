@@ -1,4 +1,4 @@
-Welcome to the raylib_misc wiki, a place where you can learn all about what this library can do.
+Welcome to the DOOR wiki, a place where you can learn all about what this library can do.
 
 # Wiki Map
 
