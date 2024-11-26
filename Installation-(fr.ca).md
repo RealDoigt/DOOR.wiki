@@ -1,14 +1,9 @@
-[english](https://github.com/RealDoigt/raylib_misc/wiki/Installation)
+[english](https://github.com/RealDoigt/DOOR/wiki/Installation)
 # Installation
-Installer un projet raylib_misc n'est pas difficile, mais il existe plusieurs moyens de le faire.
+Installer un projet DOOR n'est pas difficile, mais il existe plusieurs moyens de le faire.
 
-## Sur Linux
-### Avec RMPI
-RMPI est le script d'installation de raylib_misc.
-
-1. La première chose qu'il faut faire est de créer un dossier pour le projet. Ensuite il faut [télécharger](https://github.com/RealDoigt/RMPI/archive/refs/heads/main.zip) le script d'installation et l'y extraire.
-    * Pour que le script fonctionne correctement, il faut que tous les fichiers du zip soient au niveau de la racine du projet et non dans leur propre dossier.
-2. Exécuter le script.
+## Les autres systèmes d'exploitation
+Attention: DOOR n'a jamais été testé sur d'autres systèmes d'exploitation. Linux est la seule plateforme supportée. Pour avoir du support, il faut utiliser Linux.
 
 ### Manuellement
 Ce guide assument que le lecteur dispose des connaissances techniques nécessaires au succès de cette méthode.
@@ -21,21 +16,10 @@ Ce guide assument que le lecteur dispose des connaissances techniques nécessair
    * Bien entendu, si le but est d'avoir une compilation dynamique, il est préférable d'installer raylib normallement.
    * Dépendamment du besoin, il est possible qu'il soit nécessaire d'enlever les fichiers « .so » du dossier « lib » pour que le projet puisse compiler.
 5. Modifier le fichier dub.json ou dub.sdl afin que la bibliothèque raylib soit bien linké.
-6. [Télécharger](https://github.com/RealDoigt/raylib_misc/archive/refs/heads/main.zip) le code source de raylib_misc depuis github. Il faut mettre le dossier lib dans le dossier source du projet.
+6. [Télécharger](https://github.com/RealDoigt/DOOR/archive/refs/heads/main.zip) le code source de DOOR depuis github. Il faut mettre le dossier lib dans le dossier source du projet.
    * Alternativement, il est possible d'utiliser la commande `add-local` de dub.
-7. Optionnellement, modifier le fichier .gitignore pour exclure le dossier de raylib_misc pourrait être une bonne idée si `add-local` n'a pas été utilisée pour installer la bibliothèque.
-
-## Sur Windows
-Attention: raylib_misc n'a jamais été testé sur Windows. Windows n'est pas une plateforme supportée. Pour avoir du support, il faut utiliser Linux.
-
-### Utiliser les méthodes qui fonctionnent avec Linux
-Un peu d'adaptation sera requis, mais il devrait théoriquement être possible de les utilisés avec WSL ou d'autres émulateurs unix tel que Cygwin et MSYS2.
+7. Optionnellement, modifier le fichier .gitignore pour exclure le dossier de DOOR pourrait être une bonne idée si `add-local` n'a pas été utilisée pour installer la bibliothèque.
 
 ### L'approche native
 1. Installer raylib-d en suivant le [guide officiel (en anglais seulement)](https://github.com/schveiguy/raylib-d#installation).
-2. [Télécharger](https://github.com/RealDoigt/raylib_misc/archive/refs/heads/main.zip) le code source de raylib_misc depuis Github. Il faudra mettre le fichier « lib » de l'archive zip dans le dossier source (et le renommer « raylib_misc »).
-
-## Les autres systèmes d'exploitation
-Attention: raylib_misc n'a jamais été testé sur d'autres systèmes d'exploitation. Linux est la seule plateforme supportée. Pour avoir du support, il faut utiliser Linux.
-
-Avec un peu d'adaptation, la plupart des systèmes qui peux exécuter des scripts bash devraient pouvoir utiliser les deux premières méthodes discutés dans cet article. Dans RMPI, il faudra changer les lignes 54 et 58 à 64. Si vous adapter RMPI à votre système, veuillez s'il-vous-plaît considérer faire un demande de fusion sur son répertoire.
+2. Installer DOOR avec dub (`dub add door`).
