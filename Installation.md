@@ -24,3 +24,4 @@ The description of this method assumes the reader has sufficient technical knowl
 ### The native approach
 1. Install raylib-d using the official [raylib-d installation guide](https://github.com/schveiguy/raylib-d#installation).
 2. Install DOOR using dub (`dub add DOOR`).
+3. You're done!
