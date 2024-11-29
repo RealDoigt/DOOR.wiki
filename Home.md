@@ -5,7 +5,7 @@ Welcome to the DOOR wiki, a place where you can learn all about what this librar
 * [About](https://github.com/RealDoigt/DOOR/wiki/About)
   * [Project Goals](https://github.com/RealDoigt/DOOR/wiki/About#project-goals)
 * [Installation](https://github.com/RealDoigt/DOOR/wiki/Installation)
-* raylib_misc Library Structure
+* DOOR Library Structure
   * [Color Module](https://github.com/RealDoigt/DOOR/wiki/Color-Module)
     * [Web Colors](https://github.com/RealDoigt/DOOR/wiki/Color-Module#web-colors)
     * [X11 Colors](https://github.com/RealDoigt/DOOR/wiki/Color-Module#x11-colors)
